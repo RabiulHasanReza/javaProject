@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+
+<VBox alignment="CENTER" prefHeight="293.0" prefWidth="249.0" spacing="30" style="-fx-background-color:#c5d6f3;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="project.MainMenuController">
+    <children>
+      <ImageView fitHeight="195.0" fitWidth="947.0">
+         <image>
+            <Image url="@../../media/download.jpeg" />
+         </image>
+      </ImageView>
+        <Button onAction="#handleSearchPlayers" prefHeight="50" prefWidth="150" style="-fx-font-size: 16px; -fx-text-fill: Black; -fx-border-width: 2; -fx-border-color: black; -fx-background-color: rgb(149, 196, 235);" text="Search Players" textFill="#a12c2c" />
+        <Button onAction="#handleClubSearch" prefHeight="50" prefWidth="250" style="-fx-font-size: 16px; -fx-text-fill: black; -fx-border-width: 2; -fx-border-color: black; -fx-background-color: rgb(149, 196, 235);" text="Club-Related Search" />
+        <Button onAction="#handleAddPlayer" prefHeight="50" prefWidth="150" style="-fx-font-size: 16px; -fx-text-fill: black; -fx-border-width: 2; -fx-border-color: black; -fx-background-color: rgb(149, 196, 235);" text="Add a Player">
+         <textFill>
+            <LinearGradient endX="0.0946969841465805" endY="0.9924242451335444" startX="0.08333334868604486" startY="0.5189393505905614">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill></Button>
+        <Button onAction="#handleLoginAsClub" prefHeight="50" prefWidth="250" style="-fx-font-size: 16px; -fx-text-fill: black; -fx-border-width: 2; -fx-border-color: black; -fx-background-color: rgb(149, 196, 235);" text="Log in as a Club" textFill="#1e0101" />
+        <Button onAction="#handleExit" prefHeight="50" prefWidth="150" style="-fx-font-size: 16px; -fx-text-fill: white;-fx-border-width: 2;                 -fx-border-color: white;  -fx-background-color:rgb(204, 98, 98);" text="Exit Program" />
+    </children>
+</VBox>

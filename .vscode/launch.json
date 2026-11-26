@@ -1,0 +1,68 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Server",
+            "request": "launch",
+            "mainClass": "project.networking.Server",
+            "projectName": "javaTermProject_ca819355",
+            "vmArgs": " --module-path D:\\openjfx-23.0.1_windows-x64_bin-sdk\\javafx-sdk-23.0.1\\lib --add-modules javafx.fxml,javafx.controls,javafx.graphics,javafx.media"
+        },
+        {
+            "type": "java",
+            "name": "MainMenu",
+            "request": "launch",
+            "mainClass": "project.MainMenu",
+            "projectName": "javaTermProject_ca819355",
+            "vmArgs": " --module-path D:\\openjfx-23.0.1_windows-x64_bin-sdk\\javafx-sdk-23.0.1\\lib --add-modules javafx.fxml,javafx.controls,javafx.graphics,javafx.media"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "project.Main",
+            "projectName": "javaTermProject_ca819355",
+            "vmArgs": " --module-path D:\\openjfx-23.0.1_windows-x64_bin-sdk\\javafx-sdk-23.0.1\\lib --add-modules javafx.fxml,javafx.controls,javafx.graphics,javafx.media"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "multiplescene.Main",
+            "projectName": "javaTermProject_ca819355",
+            "vmArgs": " --module-path D:\\openjfx-23.0.1_windows-x64_bin-sdk\\javafx-sdk-23.0.1\\lib --add-modules javafx.fxml,javafx.controls,javafx.graphics,javafx.media"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "singlescene.Main",
+            "projectName": "javaTermProject_ca819355",
+            "vmArgs": " --module-path D:\\openjfx-23.0.1_windows-x64_bin-sdk\\javafx-sdk-23.0.1\\lib --add-modules javafx.fxml,javafx.controls,javafx.graphics,javafx.media"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "multiplescene.Main",
+            "projectName": "test_dac4ad08",
+            "vmArgs": " --module-path D:\\openjfx-23.0.1_windows-x64_bin-sdk\\javafx-sdk-23.0.1\\lib --add-modules javafx.fxml,javafx.controls,javafx.graphics,javafx.media"
+        },
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "App",
+            "projectName": "test_dac4ad08",
+            "vmArgs": " --module-path D:\\openjfx-23.0.1_windows-x64_bin-sdk\\javafx-sdk-23.0.1\\lib --add-modules javafx.fxml,javafx.controls,javafx.graphics,javafx.media"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "singlescene.Main",
+            "projectName": "test_dac4ad08",
+            "vmArgs": " --module-path D:\\openjfx-23.0.1_windows-x64_bin-sdk\\javafx-sdk-23.0.1\\lib --add-modules javafx.fxml,javafx.controls,javafx.graphics,javafx.media"
+        }
+    ]
+}
